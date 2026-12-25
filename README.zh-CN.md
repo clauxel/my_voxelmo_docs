@@ -6,7 +6,7 @@
 
 | 火箭正视图 | 用照片重新设计配色 | 保留原形调整高度 |
 |:---:|:---:|:---:|
-| ![橙色尾翼的 Orbit](https://voxelmo.com/examples/orbit-front.png) | ![粉色主体和绿色尾翼](examples/orbit-color.png) | ![四英寸高的灰色火箭](https://voxelmo.com/examples/orbit-4in.png) |
+| ![橙色尾翼的 Orbit](https://voxelmo.com/examples/orbit-front.png) | ![粉色主体和绿色尾翼](https://voxelmo.com/examples/orbit-color.png) | ![四英寸高的灰色火箭](https://voxelmo.com/examples/orbit-4in.png) |
 | [原始 STL](https://voxelmo.com/examples/orbit.stl) | [彩色 GLB](examples/orbit-color.glb) | [四英寸 GLB](https://voxelmo.com/examples/orbit-4in.glb) |
 
 ## 你想怎么改这枚火箭？

@@ -6,7 +6,7 @@
 
 | Front view | New colors from a photo | Original shape resized |
 |:---:|:---:|:---:|
-| ![Orbit with orange fins](https://voxelmo.com/examples/orbit-front.png) | ![Pink body and green fins](examples/orbit-color.png) | ![Gray four-inch Orbit](https://voxelmo.com/examples/orbit-4in.png) |
+| ![Orbit with orange fins](https://voxelmo.com/examples/orbit-front.png) | ![Pink body and green fins](https://voxelmo.com/examples/orbit-color.png) | ![Gray four-inch Orbit](https://voxelmo.com/examples/orbit-4in.png) |
 | [Source STL](https://voxelmo.com/examples/orbit.stl) | [Color GLB](examples/orbit-color.glb) | [4-inch GLB](https://voxelmo.com/examples/orbit-4in.glb) |
 
 ## Which rocket would you make?
